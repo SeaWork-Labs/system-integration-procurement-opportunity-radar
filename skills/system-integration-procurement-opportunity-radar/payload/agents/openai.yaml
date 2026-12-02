@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "系统集成招采商机雷达"
+display_name_en: "System Integration Procurement Opportunity Radar"
+short_description: "系统集成招采线索查询与公告核验"
+description: "查询系统集成、软硬件集成及相关实施服务的招采线索，依据公告核验集成范围及采购阶段。"
+default_prompt: "使用 $system-integration-procurement-opportunity-radar 查询系统集成招采商机，说明证据和待核验事项。"
+examples_zh:
+- "查询近30天系统集成招采商机，先展示第一页并说明待核验事项。"
+- "核验我提供的系统集成项目公告，整理集成范围、资格条件和截止时间。"
+- "分析系统集成招中标情况，说明样本覆盖和金额口径。"
+examples_en:
+- "Find recent system integration procurement opportunities, starting with page one and noting unverified details."
+- "Review my system integration notice for integration scope, eligibility and deadlines."
+- "Analyze system integration tenders and awards, explaining sample coverage and amount definitions."
+interface:
+  display_name: "系统集成招采商机雷达"
+  short_description: "系统集成招采线索查询与公告核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $system-integration-procurement-opportunity-radar 查询系统集成招采商机，说明证据和待核验事项。"
